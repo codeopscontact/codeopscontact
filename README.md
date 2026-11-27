@@ -28,6 +28,7 @@ Self-serve kits on Payhip, for teams who'd rather fix it themselves:
 - **CI Cost Reduction Kit — USD 49** — the cost-audit method from the sprint, as a kit. https://payhip.com/b/akAMp
 
 See the approach in action: the public [flake-scan-demo](https://github.com/codeopscontact/flake-scan-demo) repo shows how I measure a flake's reproduction rate under real CI conditions.
+Also on Gumroad: https://codeops.gumroad.com
 
 ## Contact
 
