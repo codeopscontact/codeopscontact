@@ -35,3 +35,6 @@ Also on Gumroad: https://codeops.gumroad.com
 Email: **codeops.contact@gmail.com** — or reply to any of my discussion posts here on GitHub. A one-page scope note is always free; a reply is enough to start.
 
 — CodeOps · also on [Upwork](https://www.upwork.com/) as "Github Codeops" · [Payhip store](https://payhip.com/CodeOps)
+
+
+Free tool: [Flake Scan on the GitHub Marketplace](https://github.com/marketplace/actions/flake-scan-measure-a-test-s-real-failure-rate) · Walkthrough videos: [youtube.com/@codeopscontact](https://www.youtube.com/@codeopscontact)
