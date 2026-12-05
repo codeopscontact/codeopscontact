@@ -13,6 +13,8 @@ Build-once restructuring, proper caching, and matrix trims for workflows that re
 **GitHub Actions Security Audit + Hardening Sprint — USD 800**
 SHA pinning, least-privilege token permissions, and credential hygiene for your workflows. Delivered as a findings report plus the hardening PRs.
 
+**Ongoing:** CI Monitoring Retainer — $299/mo. Weekly Actions health scans, a monthly report, and small fixes included, so a repaired CI stays repaired: https://contra.com/s/bXmRPcXq-ci-monitoring-retainer-monthly-actions-health-watch
+
 ## How engagement works
 
 - **Fixed price**, quoted before work starts. Typical delivery is 2–5 business days.
